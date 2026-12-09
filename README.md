@@ -1,3 +1,7 @@
+[https://space.bilibili.com/1215484179](https://www.bilibili.com/video/BV1AJyuz4E4K/?spm_id_from=333.1387.homepage.video_card.click&vd_source=678124cf83a1acc0de0ecfe5f31b07dc)
+
+ [123网盘下载: TextLab v 0.1.5 with OmniEDU 4B Q4-K-M GGUF & LlamaCPP B12774](https://1781484.share.123pan.cn/123pan/DGX9-Wxocd)
+
 https://gitee.com/leafv1972/rix
 
 https://github.com/Leafv1972/rix 
